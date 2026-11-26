@@ -1,0 +1,11 @@
+issueId,issueType,location,description,reportDate,priority,reportedBy,assignedTo,status
+CITY-2026-001,StreetLight,Avenue Mohammed V,Streetlight not working,2026-11-19,High,Citizen01,UrbanTeam01,Reported
+CITY-2026-002,Pothole,Rue Hassan II,Large pothole near the crossing,2026-11-19,Medium,Citizen02,,Reported
+CITY-2026-003,Waste,Boulevard Zerktouni,Overflowing public bin,2026-11-18,Low,Citizen03,,Reported
+CITY-2026-004,WaterLeak,Rue des Orangers,Water leak on the sidewalk,2026-11-18,Critical,Citizen04,UrbanTeam02,Reported
+CITY-2026-005,Signage,Place du Marché,Stop sign knocked down,2026-11-17,High,Citizen05,,Reported
+CITY-2026-006,Graffiti,Rue Ibn Sina,Graffiti on the public library wall,2026-11-17,Low,Citizen06,,Reported
+CITY-2026-007,StreetLight,Avenue des FAR,Flickering streetlight,2026-11-16,Medium,Citizen07,,Reported
+CITY-2026-008,Pothole,Route de Casablanca,Deep pothole on the right lane,2026-11-16,High,Citizen08,,Reported
+CITY-2026-009,Waste,Parc Lalla Hasna,Illegal dumping near the entrance,2026-11-15,Medium,Citizen09,,Reported
+CITY-2026-010,WaterLeak,Quartier Agdal,Burst pipe flooding the street,2026-11-15,Critical,Citizen10,UrbanTeam03,Reported
